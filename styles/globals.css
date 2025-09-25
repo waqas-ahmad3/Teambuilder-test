@@ -45,16 +45,3 @@
   background: rgb(9, 107, 9);
   color: #b41c4c;
 }
-
-@keyframes scroll-rtl {
-  0% {
-    transform: translateX(0);
-  }
-  100% {
-    transform: translateX(-50%);
-  }
-}
-
-.scroll-rtl {
-  animation: scroll-rtl 20s linear infinite;
-}
